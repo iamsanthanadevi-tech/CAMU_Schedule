@@ -135,6 +135,7 @@ Publish the website in the LocalHost.
 
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="output" src="https://github.com/user-attachments/assets/3f0c81d8-c5a6-4117-905e-44fb8946d969" />
 
 
 ## RESULT:
